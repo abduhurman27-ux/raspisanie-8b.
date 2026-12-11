@@ -1,0 +1,22 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:background="@drawable/widget_bg">
+    <TextView android:id="@+id/header" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="8Б  •  ГИМНАЗИЯ №4" android:textColor="#A9B7CC" android:textSize="11sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/day_date" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Понедельник" android:textColor="#FFFFFF" android:textSize="14sp" android:paddingTop="4dp"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ЗАГРУЗКА…" android:textColor="#7DD3FC" android:textSize="12sp" android:textStyle="bold" android:paddingTop="10dp"/>
+    <TextView android:id="@+id/subject" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Текущий урок" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:paddingTop="3dp"/>
+    <TextView android:id="@+id/details" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Кабинет • до звонка" android:textColor="#C5D0DF" android:textSize="12sp" android:paddingTop="3dp"/>
+    <TextView android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Следующий урок" android:textColor="#A9B7CC" android:textSize="12sp" android:paddingTop="8dp"/>
+    <TextView android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="✓ Прошедшие  •  Сейчас  •  Далее" android:textColor="#A9B7CC" android:textSize="10sp" android:paddingTop="6dp"/>
+</LinearLayout>
